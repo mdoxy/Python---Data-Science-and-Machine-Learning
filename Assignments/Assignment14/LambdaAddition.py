@@ -1,4 +1,4 @@
-# program to write lambda function which accepts one number and returns true if divisible by 5 
+# program to write lambda function which accepts two numbers and returns Addition
 
 Addition = lambda No1, No2: No1 + No2 
 
